@@ -119,3 +119,9 @@ python3 -m unittest discover -s tests
   — a minimal replay over a generic stream.
 - [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive)
   — the dataset, contract docs and payout reconciliation.
+
+## Live Telegram bot
+
+The same gateway also has a Telegram bot: **@getkickdrop_bot** — one free USDT spin a day
+for Kick viewers ($20–$500, USDT TRC-20 / ERC-20, no KYC). It is live, not an archive: the
+bot issues the same invoice links this repo describes.
