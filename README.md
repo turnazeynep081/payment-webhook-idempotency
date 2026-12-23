@@ -1,5 +1,7 @@
 # payment-webhook-idempotency
 
+> **Live now:** the gateway answers and its Telegram bot **[@getkickdrop_bot](https://t.me/getkickdrop_bot)** is active — one free USDT spin a day for Kick viewers (USDT TRC-20 / ERC-20, no KYC). Third-party legacy build, not Heleket's official API.
+
 A payment provider retries. Your endpoint receives the same `paid` event twice
 with one `event_id`, then a third time with a fresh `event_id` because a second
 worker picked the same invoice up. Nothing in the HTTP request distinguishes
